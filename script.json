@@ -1,0 +1,25 @@
+{
+  "title": "How Buddha Became a Monk",
+  "voice": "bm_george",
+  "speed": 1.0,
+  "lead": 0.4,
+  "outro": 1.1,
+  "gap": 0.3,
+  "music": "bed",
+  "sources": [
+    "Lalitavistara Sutra: the great departure (Mahabhiniskramana), Prince Siddhartha leaves Kapilavastu at age 29",
+    "Pali Canon, Majjhima Nikaya 26: Ariyapariyesana Sutta - the Buddha describes his own search for enlightenment",
+    "Buddhacarita by Ashvaghosha (c. 2nd century CE): the four sights and the great renunciation"
+  ],
+  "lines": [
+    {"text": "In ancient India, a prince saw four sights that changed everything.", "caps": "In *ancient India, | a *prince saw | four *sights."},
+    {"text": "He was Siddhartha, son of King Suddhodana, shielded from all suffering.", "caps": "He was *Siddhartha, | son of *King Suddhodana, | shielded from *all suffering."},
+    {"text": "But one day, beyond the palace walls, he saw an old man.", "caps": "But one *day, | beyond the *palace walls, | he saw an *old man."},
+    {"text": "Then a sick man, writhing in pain.", "caps": "Then a *sick man, | writhing in *pain."},
+    {"text": "Then a corpse, carried to the burning ground.", "caps": "Then a *corpse, | carried to the *burning ground."},
+    {"text": "And finally, a wandering monk, calm and free.", "caps": "And finally, a *wandering monk, | calm and *free."},
+    {"text": "That night, at twenty-nine, he kissed his sleeping wife and son goodbye.", "caps": "That *night, at *twenty-nine, | he kissed his *wife and son | *goodbye."},
+    {"text": "He cut his hair, traded silk for rags, and rode into the dark.", "caps": "He *cut his hair, | traded *silk for rags, | and rode into the *dark."},
+    {"text": "The prince became a beggar, seeking the end of suffering.", "caps": "The *prince became a *beggar, | seeking the *end of suffering."}
+  ]
+}
